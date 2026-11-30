@@ -45,6 +45,35 @@ Run from the repository root. Every command prints JSON; `search`, `add`, `set-u
 
 `add` and `set-url` probe Astra URLs: they keep MPEG-TS (`/play/<id>`) when the server serves it, because SS IPTV only shows the audio language menu for MPEG-TS, and fall back to HLS (`/play/<id>/index.m3u8`).
 
+To probe which channels in `official.m3u` fail right now: `python3 scripts/check_dead.py` (JSON with `dead` entries). Point-in-time write-ups and migration notes live in [`canales-caidos.txt`](canales-caidos.txt).
+
+## Down or unreliable origins
+
+These hosts have been **down for the whole catalog**, **refused connections**, or **failed most probes** at least once in maintainer sondeos. They are **not** safe defaults for new `set-url` / `add` unless you probe again. `official.m3u` may still reference a host that is only flaky (see partial cases).
+
+| Host | Symptom (typical) | Notes |
+|------|-------------------|-------|
+| `45.173.231.22:8000` | `connection_error` on `/play/*` | **Down 2026-11-30:** ~23 variant-1 URLs died at once; parrilla migrated to `190.60.37.115:8001`, `190.211.172.154:8965`, `190.60.40.165:1010`, `38.226.49.253:8000`, `45.232.210.1:18000`. Playlist still listed in [Origin playlists](#origin-playlists); treat as unreliable. |
+| `187.102.211.240:9001` | Timeout, no `playlist.m3u` | Historical bulk outage (~36 channels, 2026-11-18). Parrilla no longer uses this IP; see migration block in `canales-caidos.txt`. |
+| `72.1.184.5:8089` | Connection refused | Was tied to E!; still absent from lineup sources that work. |
+| `giatv.bozztv.com` | HLS no response | Kpop TV (experimentales). |
+| `live20.bozztv.com` | HLS no response | Goku TV 24/7, MAX2, MAXCINE Comedy, MALVINAS TV, Pelis Variedad 24/7, Telemix. |
+| `45.167.2.101:8000` | Down | Not in `iptv.py search` catalog. |
+| `190.217.66.92:8000` | Down | Same. |
+| `138.121.15.230:9002` | HTTP 404 | Same. |
+| `177.234.249.178:8888` | HTTP 404 | Same. |
+
+**Intermittent / partial** (host or playlist OK, some streams bad):
+
+| Host | Symptom | Notes |
+|------|---------|-------|
+| `45.232.210.1:18000` | On/off | Down 2026-11-18; back 2026-11-19; La Red `a07e` can timeout while `a084` works. Still used for La Red and CNN Chile after 2026-11-30. |
+| `38.226.49.253:8000` | Per-stream | CNN Chile HLS (`/play/a04y/index.m3u8`) returned 404 while MPEG-TS bare worked (2026-11-18); lineup uses other origins for CNN Chile. |
+
+**Channels still failing in the last full sondeo (2026-11-30, unrelated to the table above):** Telecanal Santa Cruz (`origin-us.streaminghd.cl`, HTTP 403), Malcolm 24/7 (`23.153.217.158`, 404), TNT Sports (`170.247.204.9`, 404).
+
+For dated evidence, channel lists per host, and past `set-url` tables, see [`canales-caidos.txt`](canales-caidos.txt).
+
 ## Stable hosts
 
 Not every host behaves the same. Most of the lineup uses **restream IPs** (`187.102.211.240:9001`, `38.226.49.253:8000`, etc.): VPS or home headends without a CDN, with variable latency and stability. The ones that usually load faster and hold up better are broadcast infrastructure or professional CDNs.
@@ -96,11 +125,11 @@ Among the Astra servers (`/play/aXXX`), some respond noticeably better than the 
 
 | Server | M3U list | Channels | Notes |
 |--------|----------|----------|-------|
-| `45.232.210.1:18000` | http://45.232.210.1:18000/playlist.m3u | 66 | Zona Latina, Vía X, CHV HD, Canal 13, CNN Chile, Cartoon Network, etc. Dedicated origin; starts faster than many generic restreams. |
+| `45.232.210.1:18000` | http://45.232.210.1:18000/playlist.m3u | 66 | La Red, Vía X, Zona Latina, CNN Chile, etc. Useful when up; see [Down or unreliable origins](#down-or-unreliable-origins). |
 
 ### IP restreams (most of the list)
 
-Hosts like `187.102.211.240:9001`, `190.60.40.165:1010` and `190.61.42.218:9000` carry many signals but depend on a single origin without a CDN. Useful for variety and backups; prefer a CDN when the same channel has one.
+Hosts like `190.60.37.115:8001`, `190.211.172.154:8965`, `190.60.40.165:1010` and `190.61.42.218:9000` carry many signals but depend on a single origin without a CDN. Useful for variety and backups; prefer a CDN when the same channel has one. Local snapshots: [`190.60.37.115_8001.m3u`](190.60.37.115_8001.m3u), [`190.211.172.154_8965.m3u`](190.211.172.154_8965.m3u).
 
 ### Choosing a source when adding channels
 
@@ -146,6 +175,6 @@ Several servers feeding this playlist run Astra and publish their full catalog a
 | `190.108.90.142:8000` | http://190.108.90.142:8000/playlist.m3u | 28 |
 | `38.225.116.4:22000` | http://38.225.116.4:22000/playlist.m3u | 21 |
 
-Counts verified in October 2026. Not applicable: `45.167.2.101:8000` (down), `190.217.66.92:8000` (down), `138.121.15.230:9002` (404), `177.234.249.178:8888` (404), `alfa.7057460.xyz:2095` (Xtream panel, not Astra) and CDNs with a closed catalog (`jmp2.uk`, `mdstrm.com`, `dps.live`, `dpsgo.com`, `rudo.video`, `40mediagroup.com`, etc.); see [Stable hosts](#stable-hosts). To discover more Astra hosts to vet, mine [IPTV-SV](https://github.com/JMigue85/IPTV-SV) (`IPTVSV.m3u`).
+Counts verified in October 2026. Hosts in the table that are **known down or unreliable** (including `45.173.231.22:8000`, `187.102.211.240:9001`, `72.1.184.5:8089`) are summarized in [Down or unreliable origins](#down-or-unreliable-origins) and [`canales-caidos.txt`](canales-caidos.txt). Not applicable: `45.167.2.101:8000` (down), `190.217.66.92:8000` (down), `138.121.15.230:9002` (404), `177.234.249.178:8888` (404), `alfa.7057460.xyz:2095` (Xtream panel, not Astra) and CDNs with a closed catalog (`jmp2.uk`, `mdstrm.com`, `dps.live`, `dpsgo.com`, `rudo.video`, `40mediagroup.com`, etc.); see [Stable hosts](#stable-hosts). To discover more Astra hosts to vet, mine [IPTV-SV](https://github.com/JMigue85/IPTV-SV) (`IPTVSV.m3u`).
 
 Before adopting a new source, check resolution and audio tracks with `ffprobe`: some signals carry dual audio (English first) and several Smart TV players cannot switch tracks.
