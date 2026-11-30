@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1,El Gourmet
-http://45.173.231.22:8000/play/a02c/index.m3u8
+http://190.60.37.115:8001/play/a0tq/index.m3u8
 
 #EXTINF:-1,Food Network
 http://190.61.43.117:45000/play/a08e
@@ -10,4 +10,4 @@ http://190.61.43.117:45000/play/a08e
 http://190.60.40.165:1010/play/a0om/index.m3u8
 
 #EXTINF:-1,E!
-http://45.173.231.22:8000/play/a01g/index.m3u8
+http://190.60.37.115:8001/play/a0ls/index.m3u8

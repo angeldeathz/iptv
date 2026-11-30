@@ -40,7 +40,7 @@ http://38.226.49.253:8000/play/a04k/index.m3u8
 http://38.226.49.253:8000/play/a04j/index.m3u8
 
 #EXTINF:-1,HBO+
-http://45.173.231.22:8000/play/a0ag
+http://190.60.37.115:8001/play/a0nv/index.m3u8
 
 #EXTINF:-1,HBO Pop
 http://190.60.40.165:1010/play/a0n1
@@ -58,10 +58,10 @@ http://38.226.49.253:8000/play/a05z/index.m3u8?hls
 http://38.226.49.253:8000/play/a064/index.m3u8
 
 #EXTINF:-1,Cinemax
-http://45.173.231.22:8000/play/a04u
+http://190.60.37.115:8001/play/a0n1
 
 #EXTINF:-1,TNT
-http://45.173.231.22:8000/play/a060/index.m3u8
+http://190.60.37.115:8001/play/a0l4/index.m3u8
 
 #EXTINF:-1,Warner
 http://181.224.200.5:2277/play/a01g/index.m3u8
@@ -82,7 +82,7 @@ http://181.224.200.5:2277/play/a01j
 http://38.226.49.253:8000/play/a07c/index.m3u8
 
 #EXTINF:-1,AMC
-http://45.173.231.22:8000/play/a02f/index.m3u8
+http://190.60.37.115:8001/play/a0u0/index.m3u8
 
 #EXTINF:-1,AMC Series
 http://38.226.49.253:8000/play/a03y/index.m3u8

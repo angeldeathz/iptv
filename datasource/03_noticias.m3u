@@ -13,7 +13,7 @@ https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea
 https://pnt.janusmedia.tv/hls/pnt.m3u8
 
 #EXTINF:-1,CNN Chile
-http://45.173.231.22:8000/play/a0ay/index.m3u8
+http://45.232.210.1:18000/play/a09j/index.m3u8
 
 #EXTINF:-1,CNN en Español
 http://190.61.42.218:9000/play/a00t/index.m3u8
@@ -31,7 +31,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/strea
 http://45.5.116.228:8000/play/a06s/index.m3u8
 
 #EXTINF:-1,France 24
-http://45.173.231.22:8000/play/a04b/index.m3u8
+http://190.60.40.165:1010/play/a0ml/index.m3u8
 
 #EXTINF:-1,CGTN
 http://157.100.9.51:8000/play/a1yb/index.m3u8

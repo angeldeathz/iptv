@@ -7,7 +7,7 @@ http://38.226.49.253:8000/play/a05u/index.m3u8
 http://181.224.200.5:2277/play/a0ak/index.m3u8
 
 #EXTINF:-1,Universal channel
-http://45.173.231.22:8000/play/a02d
+http://190.211.172.154:8965/play/a030
 
 #EXTINF:-1,USA Network
 http://190.211.172.154:8965/play/a02o
@@ -19,13 +19,13 @@ http://170.247.204.9:8000/play/a0aa/index.m3u8
 http://190.61.42.218:9000/play/a07d/index.m3u8
 
 #EXTINF:-1,AXN
-http://45.173.231.22:8000/play/a065
+http://190.60.37.115:8001/play/a0la
 
 #EXTINF:-1,Lifetime
-http://45.173.231.22:8000/play/a01m/index.m3u8
+http://190.60.40.165:1010/play/9vln/index.m3u8
 
 #EXTINF:-1,Comedy central
-http://45.173.231.22:8000/play/a02b
+http://190.60.37.115:8001/play/a0tp/index.m3u8
 
 #EXTINF:-1,BBC Series
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8

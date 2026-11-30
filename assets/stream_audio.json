@@ -870,6 +870,18 @@
     "checked": "2026-11-09",
     "channel": "Star Channel"
   },
+  "http://190.211.172.154:8965/play/a030": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng",
+      "?"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-11-30"
+  },
   "http://190.211.172.154:8965/play/a040": {
     "audio": "spa",
     "languages": [
@@ -925,6 +937,16 @@
     "checked": "2026-11-09",
     "channel": "Mega 2"
   },
+  "http://190.211.172.154:8965/play/a07b": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
   "http://190.211.172.154:8965/play/a07d": {
     "audio": "spa",
     "languages": [
@@ -947,6 +969,150 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "Golden"
+  },
+  "http://190.60.37.115:8001/play/a0cm": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0i0": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0k0": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0l3": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0l4": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0la": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng",
+      "?"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0le": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0ls": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0n1": {
+    "audio": "unknown",
+    "languages": [
+      "?"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0n3": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0nv": {
+    "audio": "spa",
+    "languages": [
+      "?",
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0tp": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0tq": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0u0": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
   },
   "http://190.60.40.165:1010/play/0kpe": {
     "audio": "dual",
@@ -991,6 +1157,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-11-18"
+  },
+  "http://190.60.40.165:1010/play/9vln": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
   },
   "http://190.60.40.165:1010/play/a0e5": {
     "audio": "spa",
@@ -1081,6 +1257,16 @@
     "checked": "2026-11-09",
     "channel": "ESPN 7"
   },
+  "http://190.60.40.165:1010/play/a0ml": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
   "http://190.60.40.165:1010/play/a0mo": {
     "audio": "spa",
     "languages": [
@@ -1127,6 +1313,26 @@
     "fix": "use-mpegts",
     "checked": "2026-11-09",
     "channel": "ESPN"
+  },
+  "http://190.60.40.165:1010/play/a0ny": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
+  },
+  "http://190.60.40.165:1010/play/a0o7": {
+    "audio": "eng",
+    "languages": [
+      "eng"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
   },
   "http://190.60.40.165:1010/play/a0om": {
     "audio": "spa",
@@ -1449,6 +1655,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "AMC Series"
+  },
+  "http://38.226.49.253:8000/play/a042": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
   },
   "http://38.226.49.253:8000/play/a047": {
     "audio": "dual",
@@ -1977,6 +2193,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "La Red"
+  },
+  "http://45.232.210.1:18000/play/a084": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-11-30"
   },
   "http://45.232.210.1:18000/play/a092": {
     "audio": "spa",
