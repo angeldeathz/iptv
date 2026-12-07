@@ -1,37 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="ENT Movies 1" tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Pruebas",ENT Movies 1
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/TNT_Sports_logo.svg/320px-TNT_Sports_logo.svg.png" group-title="Pruebas" audio-track="spa,eng",TNT Sports 1
+http://45.186.254.75:8000/play/a041/index.m3u8
 
-#EXTINF:-1 tvg-name="ENT Movies 2" tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Pruebas",ENT Movies 2
-https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/TNT_Sports_logo.svg/320px-TNT_Sports_logo.svg.png" group-title="Pruebas" audio-track="spa,eng",TNT Sports 2
+http://209.14.98.47:8000/play/a0vc/index.m3u8
 
-#EXTINF:-1 tvg-name="ENT Movies 3" tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Pruebas",ENT Movies 3
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="ENT Drama 1" tvg-logo="https://www.40mediagroup.com/images/channels/ent-drama.png" group-title="Pruebas",ENT Drama 1
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Drama 2" tvg-logo="https://www.40mediagroup.com/images/channels/ent-drama.png" group-title="Pruebas",ENT Drama 2
-https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Drama 3" tvg-logo="https://www.40mediagroup.com/images/channels/ent-drama.png" group-title="Pruebas",ENT Drama 3
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="ENT Classic 1" tvg-logo="https://www.40mediagroup.com/images/channels/ent-classic.png" group-title="Pruebas",ENT Classic 1
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Classic 2" tvg-logo="https://www.40mediagroup.com/images/channels/ent-classic.png" group-title="Pruebas",ENT Classic 2
-https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Classic 3" tvg-logo="https://www.40mediagroup.com/images/channels/ent-classic.png" group-title="Pruebas",ENT Classic 3
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="ENT Life 1" tvg-logo="https://www.40mediagroup.com/images/channels/ent-life.png" group-title="Pruebas",ENT Life 1
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Life 2" tvg-logo="https://www.40mediagroup.com/images/channels/ent-life.png" group-title="Pruebas",ENT Life 2
-https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
-
-#EXTINF:-1 tvg-name="ENT Life 3" tvg-logo="https://www.40mediagroup.com/images/channels/ent-life.png" group-title="Pruebas",ENT Life 3
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/TNT_Sports_logo.svg/320px-TNT_Sports_logo.svg.png" group-title="Pruebas" audio-track="spa,eng",TNT Sports 3
+http://157.100.9.51:8000/play/a1re/index.m3u8

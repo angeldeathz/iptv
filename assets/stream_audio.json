@@ -1,4 +1,14 @@
 {
+  "http://157.100.9.51:8000/play/a1re": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
+  },
   "http://157.100.9.51:8000/play/a1yb": {
     "audio": "spa",
     "languages": [
@@ -2118,6 +2128,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-11-18"
+  },
+  "http://45.186.254.75:8000/play/a041": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
   },
   "http://45.186.254.75:8000/play/a04v": {
     "audio": "spa",
