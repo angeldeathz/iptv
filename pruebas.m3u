@@ -1,19 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="ESPN 1" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 1
-http://190.211.172.154:8965/play/a036/index.m3u8
+#EXTINF:-1 channel-id="68e8fd7c3ede4398bc69af93" tvg-id="68e8fd7c3ede4398bc69af93" tvg-chno="5" tvg-name="Dragon Ball Z" tvg-logo="https://images.pluto.tv/channels/68e8fd7c3ede4398bc69af93/colorLogoPNG_1775550158845.png" group-title="Anime",Dragon Ball Z
+https://jmp2.uk/plu-68e8fd7c3ede4398bc69af93.m3u8
 
-#EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 2
-http://190.60.37.115:8001/play/a0i9/index.m3u8
+#EXTINF:-1 tvg-name="Dragon Ball GT 24H" tvg-logo="https://i.imgur.com/b4zOCY2.png", Dragon Ball GT 24H
+http://svrhost.club/live/DPMN0BNHM/9TPO08VHZ/15938.m3u8?tkn=1612631817
 
-#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 3
-http://45.186.254.75:8000/play/a07x
+#EXTINF:-1 tvg-name="Dragon Ball Super 24H" tvg-logo="https://i.imgur.com/FjmeFap.jpg", Dragon Ball Super 24H
+http://svrhost.club/live/DPMN0BNHM/9TPO08VHZ/3325.m3u8?tkn=1612631817
 
-#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 4
-http://157.100.9.51:8000/play/a1t7
+#EXTINF:-1 tvg-id="" tvg-name="DRAGON BALL " tvg-logo="http://185.53.90.49:2095/logos/24hhss.png" group-title="24HS INFANTIL ",DRAGON BALL 
+http://authxplus-2.xyz:2082/LIST-MIGIRATION-wDrCRfDwQN/6RVDcGyiOx/684
 
-#EXTINF:-1 tvg-name="ESPN 5" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 5
-http://209.14.98.47:8000/play/a0xe
-
-#EXTINF:-1 tvg-name="ESPN 6" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Pruebas" audio-track="spa,eng",ESPN 6
-http://186.33.1.71:8000/play/a0kg
