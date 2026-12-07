@@ -19,10 +19,10 @@ http://38.226.49.253:8000/play/a07t/index.m3u8
 http://190.60.40.165:1010/play/0kpe
 
 #EXTINF:-1,ESPN
-http://190.60.40.165:1010/play/a0nt
+http://190.211.172.154:8965/play/a036/index.m3u8
 
 #EXTINF:-1,ESPN
-http://190.60.40.165:1010/play/a0jx/index.m3u8
+http://190.60.37.115:8001/play/a0i9/index.m3u8
 
 #EXTINF:-1,ESPN 2
 http://190.60.40.165:1010/play/db56/index.m3u8

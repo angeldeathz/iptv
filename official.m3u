@@ -451,13 +451,13 @@ http://190.211.172.154:8965/play/a040/index.m3u8
 http://38.226.49.253:8000/play/a07t/index.m3u8
 
 #EXTINF:-1 tvg-name="144 ESPN 1" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Deportes" audio-track="spa,eng",144 ESPN 1
-http://190.60.40.165:1010/play/a0jx/index.m3u8
+http://190.60.40.165:1010/play/0kpe
 
 #EXTINF:-1 tvg-name="145 ESPN 2" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Deportes" audio-track="spa,eng",145 ESPN 2
-http://190.60.40.165:1010/play/a0nt
+http://190.211.172.154:8965/play/a036/index.m3u8
 
 #EXTINF:-1 tvg-name="146 ESPN 3" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Deportes" audio-track="spa,eng",146 ESPN 3
-http://190.60.40.165:1010/play/0kpe
+http://190.60.37.115:8001/play/a0i9/index.m3u8
 
 #EXTINF:-1 tvg-name="147 ESPN 2 1" tvg-logo="https://docdog.top/logo/countries//argentina/espn-2-ar.png" group-title="Deportes" audio-track="spa,eng",147 ESPN 2 1
 http://190.60.40.165:1010/play/db56/index.m3u8

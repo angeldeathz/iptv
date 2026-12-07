@@ -9,6 +9,16 @@
     "fix": "keep-hls",
     "checked": "2026-12-06"
   },
+  "http://157.100.9.51:8000/play/a1t7": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
+  },
   "http://157.100.9.51:8000/play/a1yb": {
     "audio": "spa",
     "languages": [
@@ -314,6 +324,17 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "Universal Premiere"
+  },
+  "http://186.33.1.71:8000/play/a0kg": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-12-06"
   },
   "http://186.33.1.71:8000/play/a0l2": {
     "audio": "spa",
@@ -892,6 +913,16 @@
     "fix": "use-mpegts",
     "checked": "2026-11-30"
   },
+  "http://190.211.172.154:8965/play/a036": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
+  },
   "http://190.211.172.154:8965/play/a040": {
     "audio": "spa",
     "languages": [
@@ -999,6 +1030,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-11-30"
+  },
+  "http://190.60.37.115:8001/play/a0i9": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
   },
   "http://190.60.37.115:8001/play/a0k0": {
     "audio": "spa",
@@ -1635,6 +1676,16 @@
     "checked": "2026-11-09",
     "channel": "TNT Sports Premium"
   },
+  "http://209.14.98.47:8000/play/a0xe": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
+  },
   "http://38.226.49.253:8000/play/a030": {
     "audio": "spa",
     "languages": [
@@ -2171,6 +2222,16 @@
     "fix": "use-mpegts",
     "checked": "2026-11-09",
     "channel": "FMH Movies"
+  },
+  "http://45.186.254.75:8000/play/a07x": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-06"
   },
   "http://45.186.254.75:8000/play/a08n": {
     "audio": "spa",
