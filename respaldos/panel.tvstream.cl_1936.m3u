@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1754_Pudahuel_TV.png",Pudahuel TV ✪ | CL
+https://panel.tvstream.cl:1936/8000/8000/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1463_Radio_Bienvenida_FM.png",Radio Bienvenida FM | CL
+https://panel.tvstream.cl:1936/8012/8012/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/410_Radio_Camila_TV.png",Radio Camila TV | CL
+https://panel.tvstream.cl:1936/8008/8008/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1565_Radio_Imagen_106_5.png",Radio Imagen 106.5 | CL
+https://panel.tvstream.cl:1936/8066/8066/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/521_Recuerdos_Retro_Radio_TV.png",Recuerdos Retro Radio TV | CL
+https://panel.tvstream.cl:1936/8034/8034/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/329_TV_Elqui.png",TV Elqui | CL
+https://panel.tvstream.cl:1936/campu/campu/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="Chile",Girovisual TV HD (El Quisco / San Antonio - Valparaíso) [No 24/7]
+https://panel.tvstream.cl:1936/puekxmssxt/puekxmssxt/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/313_Puerta_Norte.png" group-title="CHILE",Puerta Norte | CL
+https://panel.tvstream.cl:1936/8030/8030/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qU3E0kX.png" group-title="CHILE",Radio Ritmo (1080p) [Not 24/7]
+https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AAUvwnj90kC8kqjZ69oiVT718JUs9iedB5o1w9cKfApo=s200" group-title="Musicales",Portal Foxmix Chile
+https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VlKl2VB.png" group-title="Religiosos",VC Online (Chile)
+https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8

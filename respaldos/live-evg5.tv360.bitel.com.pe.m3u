@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1,Onda TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eYXqkyN.png" group-title="Canales de Perú",Imperial Television
+https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K2ZimRv.png" group-title="Canales de Perú",Master TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BAaR5T5.png" group-title="Canales de Perú",Media TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zK1YcpJ.png" group-title="Canales de Perú",Mega TV Jaen
+https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Canales de Perú",Miel TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6bi7fGB.jpeg" group-title="Canales de Perú",Qollasuyo TV
+https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oWJauwQ.png" group-title="Canales de Perú",Qosqo Times
+https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rwA3HIp.png" group-title="Canales de Perú",Rumbamix TV
+https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CI4CNgL.jpeg" group-title="Canales de Perú",Telesystem TV
+https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0fg6m2L.png" group-title="Canales de Perú",TV Norte Chiclayo
+https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VhWuaER.jpeg" group-title="Canales de Perú",Yurivision
+https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767644988528/aceceab14c39_480_270.png" group-title="Cine / Películas",Creo Latino
+https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/26/23/177981261781/1666ae69c89b_480_270.png" group-title="Cine / Películas",Fillka TV
+https://live-evg5.tv360.bitel.com.pe/bitel/fillka/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767645593708/be4c102c0389_480_270.jpg" group-title="Deportes",Fierro a Fondo (Internacional)
+https://live-evg5.tv360.bitel.com.pe/bitel/fierroSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="Informativos",Exitosa TV (Perú - Nacional)
+https://live-evg5.tv360.bitel.com.pe/bitel/exitosa_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5IwS0sJ.png" group-title="Perú",Like TV HD (Nacional)
+https://live-evg5.tv360.bitel.com.pe/bitel/fuegotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Y9k9XSO.png" group-title="Perú",Nativa TV HD (Santiago)
+https://live-evg5.tv360.bitel.com.pe/bitel/nativa/playlist.m3u8

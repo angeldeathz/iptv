@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1,Casma TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
+#EXTINF:-1,Neo TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
+#EXTINF:-1,Riku TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/riku/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CsW4Op8.png" group-title="Canales de Perú",Andes Television
+https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OSvegAq.png" group-title="Canales de Perú",DTV (peru)
+https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ScCAgGB.png" group-title="Canales de Perú",Nativa TV Satipo
+https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png" group-title="Canales de Perú",Peques TV
+https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KnJAqbd.png" group-title="Canales de Perú",Piuratv
+https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BYcxI03.png" group-title="Canales de Perú",Radio Rumba TV
+https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PswowQP.png" group-title="Canales de Perú",Radio Uno Tacna
+https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I4grcqk.png" group-title="Canales de Perú",Region TV Callao
+https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nHMqAHn.jpeg" group-title="Canales de Perú",RTP (peru)
+https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zgyNuVE.jpeg" group-title="Canales de Perú",Studio Pasco TV
+https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="Canales de Perú",Teleselva
+https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V10iVeh.png" group-title="Canales de Perú",Wtv
+https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VWC6Pt1.png" group-title="Canales de Perú",Yurimaguas TV
+https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="Perú",Global TV HD (Nacional)
+https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eotfCMd.png" group-title="Perú",Super Canal
+https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1,Bandamax (1080p)
+https://streaming.onnethn.com/Bandamax/index.m3u8
+#EXTINF:-1,Caracol Internacional (1080p)
+https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
+#EXTINF:-1,Las Estrellas Latin America (1080p)
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
+#EXTINF:-1,RCN Novelas (1080p)
+https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Canales de Chile",Nick Jr. Latin America
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Canales de Chile",TCM Latin America Chile
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Canales de México",Lifetime Latin America Mexico
+https://streaming.onnethn.com/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Movies",Cinemax Latin America (720p)
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Undefined",HBO Latin America SD (1080p)
+https://streaming.onnethn.com/HBO/playlist.m3u8

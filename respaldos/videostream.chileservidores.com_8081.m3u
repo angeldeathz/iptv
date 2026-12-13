@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1645_CalbucoNet.png",CalbucoNet ✪ | CL
+https://videostream.chileservidores.com:8081/chiloe5/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1391_En_la_Noticia.png",En la Noticia | CL
+https://videostream.chileservidores.com:8081/chiloe4/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/360_Osorno_TV_.png",Osorno TV+ | CL
+https://videostream.chileservidores.com:8081/osornotv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mdYIKyt.png" group-title="Canales de Chile",Canal Chilote
+https://videostream.chileservidores.com:8081/chiloe2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mKUQoX7.png" group-title="Canales de Chile",Canal Latino 54
+https://videostream.chileservidores.com:8081/latina/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jUPHG21.png" group-title="Canales de Chile",Gvision
+https://videostream.chileservidores.com:8081/tome/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/409_Radio_Chiloe.png" group-title="Canales de Chile",Radio Chiloe
+https://videostream.chileservidores.com:8081/chiloe1/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/390_Radio_Universal.png" group-title="Canales de Chile",Radio Universal
+https://videostream.chileservidores.com:8081/universal/index.m3u8

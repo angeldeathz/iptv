@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1683_13_Cocina.png",13 Cocina
+https://redirector.dps.live/hls/13cocina/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png",13 Cultura
+https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1446_13_Festival.png",13 Festival
+https://redirector.dps.live/hls/13festival/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1448_13_Realities.png",13 Realities
+https://redirector.dps.live/hls/13realities/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1032_13_Teleseries.png",13 Teleseries
+https://redirector.dps.live/hls/13t/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1684_13_Viajes.png",13 Viajes
+https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/252_Aire_de_Santa_Fe.png",Aire de Santa Fe | AR
+https://redirector.dps.live/hls/airedesantafetv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ikEs9b8.png" group-title="Canales de Chile",El Pinguino TV
+https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="Canales de Chile",ITV Patagonia
+https://redirector.dps.live/hls/itv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Canales de Chile",Pucon TV
+https://redirector.dps.live/hls/pucontv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="Canales de Chile",T13 en Vivo
+https://redirector.dps.live/hls/t13/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="Canales de Chile",Turno
+https://redirector.dps.live/hls/turno/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/13i_2018.png/500px-13i_2018.png" group-title="Chile",13 Internacional HD (Nacional)
+https://redirector.dps.live/hls/13intav/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RTzFmAi.png" group-title="Chile",13 POP HD (Nacional)
+https://redirector.dps.live/hls/13pop/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1733_Canal_13.png" group-title="Chile",Canal 13
+https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD (Geo-Blocked)
+https://redirector.dps.live/hls/chv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa Quito [No 24/7] (Pichincha)
+https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/canal2quellon/picture?width=800&height=800" group-title="general",Canal 2 Quellón (3) [CL]
+https://redirector.dps.live/hls/tvquellon/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Televisi%C3%B3n_Regional_de_Chile_-_logo.png" group-title="general",TVR Television Regional (1) [CL]
+https://redirector.dps.live/hls/tvr/playlist.m3u8

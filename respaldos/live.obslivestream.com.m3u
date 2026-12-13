@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1093_Genios_TV.png",Genios TV | PE
+https://live.obslivestream.com/geniostvmux/index.m3u8?PlaylistM3UCL
+#EXTINF:-1,Master TV (480p)
+https://live.obslivestream.com/mastertv/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1095_OK_TeVe.png",OK TeVe | PE
+https://live.obslivestream.com/oktv/video.m3u8?token=Bk-DXAXulO1OV0&PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1092_Planeta_TV.png",Planeta TV | PE
+https://live.obslivestream.com/planetatv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1183_VZ_TV.png",VZ TV | PE
+https://live.obslivestream.com/vztv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="Canales de Ecuador",Sono Onda TV
+https://live.obslivestream.com/sonoondatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iHaFLHX.png" group-title="Canales de Perú",Radiotv Oriente
+https://live.obslivestream.com/tvoriente/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QB3tz0d.png" group-title="Canales de Perú",Sanjuaneratv
+https://live.obslivestream.com/sanjuanera/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GkSoxhx.png" group-title="Canales de Perú",Viva TV Yurimaguas
+https://live.obslivestream.com/vivatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DAK5ZnD.png" group-title="Entretenimiento / Cine / Series",RSelvaTV (Perú - Pucallpa - Ucayali)
+https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bEJK3RN.png" group-title="General",Autentica Television (720p) [Not 24/7]
+https://live.obslivestream.com/autenticatvmux/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="General",Canal 8 Catacaos (720p) [Not 24/7]
+https://live.obslivestream.com/canal8/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ug6XNIU.png" group-title="General",Telecolor Yurimaguas (720p) [Not 24/7]
+https://live.obslivestream.com/telecolormux/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aJ4XExn.png" group-title="General",Via Altomayo (720p) [Not 24/7]
+https://live.obslivestream.com/viaaltomayomux/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/asD5y7i.png" group-title="Music",Makao TV (1080i)
+https://live.obslivestream.com/makaomux/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/W6FDUwt.png" group-title="News",Conecta2TV (720p) [Not 24/7]
+https://live.obslivestream.com/conecta2/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtvtotalyurimaguas/picture?width=800&height=800" group-title="news",RTV TOTAL [PE]
+https://live.obslivestream.com/rtvtotal/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="Perú",CR TV HD
+https://live.obslivestream.com/crtvmux/index.m3u8
+#EXTINF:-1 tvg-logo="https://impactotvdigital.pe/wp-content/uploads/2023/12/fondo4.png" group-title="Perú",Impacto TV Digital SD
+https://live.obslivestream.com/reddigital/index.m3u8
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/OX5yIxwlS0G571zxAPU4IAv3R53fAlSTAQU14awu.png" group-title="Perú",Super Canal
+https://live.obslivestream.com/supercanal/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EeNpfIr.png" group-title="Perú",Uranio TV (Yurimaguas) HD [No 24/7] (Loreto)
+https://live.obslivestream.com/uraniotv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/X7cPyP2.png" group-title="Undefined",Controversia TV (720p) [Not 24/7]
+https://live.obslivestream.com/controversiatv/index.m3u8

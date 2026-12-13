@@ -228,3 +228,88 @@ Lista rápida — estado en official.m3u tras migración
   La Red, Canal 13, Via X, Zona Latina, CNN Internacional, BBC News,
   France 24, CGTN ........... OK en orígenes actuales (sondeo 2026-11-19)
   CNN Chile ................... sigue con HLS caído en la variante de parrilla
+
+==========================================================
+Sondeo y migración: 2026-12-13 (UTC-3)
+==========================================================
+Método: reprobe hosts históricos (/playlist.m3u Astra), scripts/check_dead.py
+en official.m3u, búsqueda iptv.py search en orígenes vivos; URLs aplicadas con set-url.
+
+Reprobe — hosts documentados antes (¿revivieron?)
+------------------------------------------------
+  187.102.211.240:9001 .......... NO (timeout / sin playlist)
+  45.232.210.1:18000 ............ SÍ (playlist HTTP 200, 66 entradas)
+  72.1.184.5:8089 ............... NO (connection refused)
+  giatv.bozztv.com / live20 ..... NO (TLS/stream sin respuesta en muestra)
+  38.226.49.253:8000 ............ NO — pasó de “host vivo, HLS puntual” a
+                                   connection refused en todo el servidor
+  45.173.231.22:8000 ............ NO (connection refused; ya no en official.m3u)
+  157.100.9.51:8000 ............. NO (timeout en /playlist.m3u)
+
+Outage nuevo (no estaba como caído total en noviembre)
+------------------------------------------------------
+  38.226.49.253:8000 — caída total el 2026-12-13
+    Afectaba 13 entradas en parrilla: TVN, Via X Esports, HBO 2/ Mundi/
+    Signature/ Family, Cinecanal, SPACE, FX, AMC Series, A&E, ESPN Premium,
+    Animal Planet, RAI (URLs …/play/a0xx en 38.226).
+
+  157.100.9.51:8000 — sin respuesta (timeout)
+    3 entradas: CGTN, ETC TV, TNT Sports (variante 2).
+
+  CDN XITE (cloudfront d726… / dvnf…) — connection_error
+    XITE Hits; XITE Just Chill (sin reemplazo estable público; ver backup).
+
+  23.153.217.158:8080 — Malcolm 24/7 HTTP 404 (Xtream; sin hit en Astra).
+
+  190.60.40.165:1010 — ruta Hola Tv a0om → 404; otras rutas del mismo host OK.
+
+Hosts Astra caídos adicionales en el sondeo de orígenes (2026-12-13)
+--------------------------------------------------------------------
+  170.244.209.30:8000 — timeout (no usado masivamente en parrilla actual).
+
+Migración aplicada — set-url / backup (official reconstruida, 220 canales)
+----------------------------------------------------------------------------
+  8 TVN .................. 190.61.42.218:9000/play/a090
+ 51 CGTN ................. 190.108.83.69:8000/play/a07h
+ 54 ETC TV ............... 38.224.48.4:8000/play/a0xd
+ 55 Via X Esports ........ 45.186.254.75:8000/play/a0dd
+ 91 HBO 2 (var.2) ......... 186.33.1.71:8000/play/a00c
+ 92 HBO Mundi ............. 45.186.254.75:8000/play/a0bn
+ 93 HBO Signature ......... 45.186.254.75:8000/play/a0bm
+ 97 HBO Family ............ 190.60.40.165:1010/play/a0p7
+ 98 Cinecanal ............. 190.60.40.165:1010/play/yijj
+ 99 SPACE ................. 190.60.40.165:1010/play/a0p9
+107 FX .................... 190.60.40.165:1010/play/4bdw
+109 AMC Series ............ 190.61.42.218:9000/play/a0cp
+130 A&E ................... 190.60.40.165:1010/play/pabt
+141 TNT Sports (var.2) .... 190.61.42.218:9000/play/a05i
+144 ESPN Premium .......... 190.60.40.165:1010/play/y81d
+179 XITE Hits ............. cdn-ue1-prod.tsv2.amagi.tv/.../hitsuk-samsunguk/...
+189 Animal Planet ......... 190.60.40.165:1010/play/7gjf
+201 Hola Tv ............... 190.60.40.165:1010/play/a0mm (antes a0om)
+208 RAI ................... 45.186.254.75:8000/play/a047
+167 TVE (música) .......... 190.60.40.165:1010/play/a0o9 (corrige 403 en 38.44)
+
+Respaldo (sin fuente viva encontrada)
+-------------------------------------
+ 72 Malcolm 24/7 — backup.m3u (Xtream 23.153…/281253)
+180 XITE Just Chill — backup.m3u (cloudfront dvnf… caído)
+
+Sondeo final check_dead.py tras migración: 0 muertos.
+
+==========================================================
+Catálogo unlimited1-cl-isp.dps.live (GitHub / cl.m3u)
+==========================================================
+Patrón: https://unlimited1-cl-isp.dps.live/<slug>/<slug>.smil/playlist.m3u8
+Fuentes: cl.m3u del repo, iptv-org/streams/cl.m3u, listas M3U.CL / gists.
+
+En cl.m3u hay 23 slugs en unlimited1-cl-isp; en parrilla+backup+datasource hay 5:
+  tvr, supersonikatv, tvu, ucvtveventos, coopetv (esta última en backup; official
+  usa pantera1 para Cooperativa).
+
+18 slugs en cl.m3u que NO están en official (candidatos regionales / radio):
+  atv, c9, campustv, canal2, girovisual2, holvoettv, inet2, isb, itv, laclavetv,
+  pucontv, rcruz, sportinghd, t13radio, thema, tvquellon, uchiletv, vtvquillota
+
+Otros en GitHub (m3u.cl / gist): lared, uatv, interactivatv, mega (edge unlimited1),
+  thema — mismo host; no hay índice público tipo playlist.m3u en dps.live.

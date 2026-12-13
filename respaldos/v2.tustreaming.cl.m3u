@@ -1,0 +1,91 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/372_Canal_Sur_Patagonia.png",Canal Sur Patagonia | CL
+https://v2.tustreaming.cl/fmarcoirirs/tracks-v1a1/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1811_DCH___Hazlo_Tu.png",DCH - Hazlo Tu | CL
+https://v2.tustreaming.cl/hazlotu/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1682_Frecuencia_Cultural.png",Frecuencia Cultural ✪ | CL
+https://v2.tustreaming.cl/frecuenciacultural/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1764_Grupo_Libra_TV.png",Grupo Libra TV ✪ | CL
+https://v2.tustreaming.cl/libratv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1164_Maule_Vision.png",Maule Vision | CL
+https://v2.tustreaming.cl/maulevisiontv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1808_Radio_Isabella.png",Radio Isabella ✪ | CL
+https://v2.tustreaming.cl/radioisabella/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/408_Radio_Las_Nieves.png",Radio Las Nieves | CL
+https://v2.tustreaming.cl/rln/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/167_Radio_Vida_Curico.png",Radio Vida Curico | CL
+https://v2.tustreaming.cl/radiovidacurico/rewind-999999.m3u8?PlaylistM3UCL
+#EXTINF:-1,Ritoque TV (720p)
+https://v2.tustreaming.cl/unetev/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1807_Suena_TV.png",Suena TV ✪ | CL
+https://v2.tustreaming.cl/suenatv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hyxkJYV.png" group-title="Canales de Chile",15.1 BPB
+https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Canales de Chile",Atacama TV
+https://v2.tustreaming.cl/atacamatv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KL6pgaL.png" group-title="Canales de Chile",Campo Abierto TV
+https://v2.tustreaming.cl/catvlive/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ReZXqWR.png" group-title="Canales de Chile",Canal Local
+https://v2.tustreaming.cl/canallocalcl/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/F1it6fh.png" group-title="Canales de Chile",Chile Channel
+https://v2.tustreaming.cl/chilechannel/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3tqrImm.png" group-title="Canales de Chile",Chiloe Red 25
+https://v2.tustreaming.cl/chiloered/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png" group-title="Canales de Chile",China Channel
+https://v2.tustreaming.cl/chinachannel/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1768_Coyhaique_TV.png" group-title="Canales de Chile",Coyhaique TV
+https://v2.tustreaming.cl/coyhaiquetv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/65Xk6oI.png" group-title="Canales de Chile",DCH TV
+https://v2.tustreaming.cl/dchtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://enlineamaule.cl/wp-content/uploads/2025/08/En-linea-Maule841351465.png" group-title="Canales de Chile",En Linea Maule
+https://v2.tustreaming.cl/enlineamauletv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1UokOyN.png" group-title="Canales de Chile",FM Plus TV
+https://v2.tustreaming.cl/fmplus/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZhwmWXD.png" group-title="Canales de Chile",Frecuencia 7 TV
+https://v2.tustreaming.cl/frecuencia7/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png" group-title="Canales de Chile",La Comarca TV
+https://v2.tustreaming.cl/lcomarcatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8SCnoiZ.png" group-title="Canales de Chile",Odisea TV
+https://v2.tustreaming.cl/odiseatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8DXWU8z.png" group-title="Canales de Chile",Radio America TV
+https://v2.tustreaming.cl/americamovil/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/406_Radio_Ancoa_TV.png" group-title="Canales de Chile",Radio Ancoa TV
+https://v2.tustreaming.cl/radioancoatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/puWBnP3.png" group-title="Canales de Chile",Radio Armonia TV
+https://v2.tustreaming.cl/armoniamovil/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png" group-title="Canales de Chile",Radio Fantasia TV
+https://v2.tustreaming.cl/fantasiatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1502_Radio_Panoramica.png" group-title="Canales de Chile",Radio Panoramica
+https://v2.tustreaming.cl/alingeproducciones/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/167_Radio_Vida_Curico.png" group-title="Canales de Chile",Radio Vida Curico
+https://v2.tustreaming.cl/radiovidacurico/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FnInQRd.png" group-title="Canales de Chile",Tevex
+https://v2.tustreaming.cl/tevex/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Canales de Chile",UTV (chile)
+https://v2.tustreaming.cl/utv/index.m3u8
+#EXTINF:-1 tvg-logo="https://canal11aysen.cl/wp-content/uploads/2022/05/canal-once-puerto-aysen-150x150.png" group-title="Chile",Canal 11 (Aysen)
+https://v2.tustreaming.cl/canal11aysen/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1553_Providencia_Television.png" group-title="CHILE",Providencia Television | CL
+https://v2.tustreaming.cl/providenciatv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1625_TeleOvalle.png" group-title="CHILE",TeleOvalle ✪ | CL
+https://v2.tustreaming.cl/teleovalle/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://radioamerica.cl/wp-content/uploads/2025/07/logo-america.png" group-title="general",America TV [CL]
+https://v2.tustreaming.cl/radioamericatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tucanalregional/picture?width=800&height=800" group-title="general",Atacama TV (1) [CL]
+https://v2.tustreaming.cl/atacamatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tucanalregional/picture?width=800&height=800" group-title="general",Atacama TV (2) [CL]
+https://v2.tustreaming.cl/atacamatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tucanalregional/picture?width=800&height=800" group-title="general",Atacama TV (3) [CL]
+https://v2.tustreaming.cl/atacamanoticias/index.m3u8
+#EXTINF:-1 tvg-logo="https://canallocal.cl/wp-content/uploads/2020/04/cropped-CANALLOCAL-2.png" group-title="general",Canal Local Quillota (2) [CL]
+https://v2.tustreaming.cl/canallocalcl/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://www.canalsurpatagonia.cl/wp-content/uploads/2024/07/Canal-Sur-Patagonia-272x90-2-jpg.avif" group-title="general",Canal Sur Patagonia (1) [CL]
+https://v2.tustreaming.cl/fmarcoirirs/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.canalsurpatagonia.cl/wp-content/uploads/2024/07/Canal-Sur-Patagonia-272x90-2-jpg.avif" group-title="general",Canal Sur Patagonia (2) [CL]
+https://v2.tustreaming.cl/fmarcoirirs/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/clicktvchile/picture?width=800&height=800" group-title="general",ClickTv Chile (Coronel) (1) [CL]
+https://v2.tustreaming.cl/clicktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/clicktvchile/picture?width=800&height=800" group-title="general",ClickTv Chile (Coronel) (2) [CL]
+https://v2.tustreaming.cl/clicktv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="Religious",TNE (720p) [Not 24/7]
+https://v2.tustreaming.cl/tnetv/index.m3u8

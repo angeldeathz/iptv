@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/414_AE_Radio.png",AE Radio ✪ | CL
+https://scl.edge.grupoz.cl/aeradiodos/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1771_Qultura.png",Qultura ✪ | CL
+https://scl.edge.grupoz.cl/transmision/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/24qGdyn.jpeg" group-title="Canales de Chile",Isa TV
+https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png" group-title="Canales de Chile",Radio Uniacc
+https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w91IBj7.png" group-title="Canales de Chile",RTC Television
+https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.rHvoHeuliTNXlNypGMzHtQHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=8c796cf2326ad76f0b7d97cc3e613311da9eec3c411923efe7de04e77811480e&ipo=images" group-title="CHILE",Mi Radio
+https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/retroplustv/picture?width=200&height=200" group-title="Musicales",Retro Plus TV Chile
+https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.mediabanco.com/wp-content/uploads/2021/11/senal-logo2-1.png" group-title="outdoor",Mediabanco Chile [CL]
+https://scl.edge.grupoz.cl/mediabanco_prueba/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="Venezuela",Torococo TV
+https://scl.edge.grupoz.cl/torococotv/live/playlist.m3u8

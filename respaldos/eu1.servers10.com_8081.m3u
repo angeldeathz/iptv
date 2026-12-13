@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1268_Fare_Sport_MX.png",Fare Sport MX | MX
+https://eu1.servers10.com:8081/8140/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1792_Pirque_TV.png",Pirque TV ✪ | CL
+https://eu1.servers10.com:8081/laureltv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1686_San_Pedro_SAT.png",San Pedro SAT | PE
+https://eu1.servers10.com:8081/8156/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YmFjnsF.png" group-title="Canales de Colombia",Reyali
+https://eu1.servers10.com:8081/8090/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0kZrwD3.png" group-title="Canales de Colombia",Teleandes
+https://eu1.servers10.com:8081/teleandes/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="Canales de Ecuador",Metropoli Medios TV
+https://eu1.servers10.com:8081/8214/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="Canales de Ecuador",Radio Cuenca Estereo
+https://eu1.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GjME5H0.png" group-title="Canales de Perú",La Fabulosa TV
+https://eu1.servers10.com:8081/8004/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IqsB6VR.jpeg" group-title="Canales de Perú",NZK Television
+https://eu1.servers10.com:8081/8258/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9OXF9EK.png" group-title="Canales de Perú",Usil TV
+https://eu1.servers10.com:8081/8162/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/canal13canarias/picture?width=200&height=200" group-title="Canarias",Canal 13 Canarias
+https://eu1.servers10.com:8081/8316/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1498617906560737281/iOri7Ujk_200x200.jpg" group-title="Canarias",Factoría de Carnaval
+https://eu1.servers10.com:8081/8116/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/delaredulintv/picture?width=200&height=200" group-title="Cantabria",De Laredu Lin TV
+https://eu1.servers10.com:8081/8034/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/334_Canal_74_TeVe.png" group-title="CHILE",Canal 74 TeVe | CL
+https://eu1.servers10.com:8081/8050/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1voWgLI.png" group-title="Colombia",Ultra Casanare TV (1080p) [Not 24/7]
+https://eu1.servers10.com:8081/8072/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FLjdHy3V/Cedros-TV-1.png" group-title="Costa Rica",CEDROS TV HD [No 24/7]
+https://eu1.servers10.com:8081/cedrostv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/flbMpMP.png" group-title="Ecuador",Señal Positiva TV HD [No 24/7](Guayas)
+https://eu1.servers10.com:8081/8108/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/51/3/canal-reus-tv-logo-png_seeklogo-510873.png" group-title="España",Canal Reus TV (Reus - Tarragona)
+https://eu1.servers10.com:8081/8166/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hutdRfk.png" group-title="General;Lifestyle;Music;News",CEACOM TV (1080p) [Not 24/7]
+https://eu1.servers10.com:8081/ceacom/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Music",La Perla Radio TV (720p) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9rU6yWo.jpg" group-title="News",Mario Pinto TV (720p) [Not 24/7]
+https://eu1.servers10.com:8081/8028/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jbm2S9O.jpg" group-title="News",Prensa Latina TV (1080p)
+https://eu1.servers10.com:8081/8192/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SNUaCCw.png" group-title="Religious",MCN Television (720p)
+https://eu1.servers10.com:8081/8338/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TJNXjS2.png" group-title="Religious",RadioMensaje TV (720p)
+https://eu1.servers10.com:8081/8230/index.m3u8
+#EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/ccviison-1.png" group-title="República Dominicana",CV Vision TV HD
+https://eu1.servers10.com:8081/8128/index.m3u8

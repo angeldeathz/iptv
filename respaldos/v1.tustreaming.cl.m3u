@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/79_En_Linea_Maule.png",En Linea Maule | CL
+https://v1.tustreaming.cl/enlineamauletv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1412_Enlace_BPB.png",Enlace BPB | CL
+https://v1.tustreaming.cl/enlacebpbtv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/784_Madero_TV.png",Madero TV | CL
+https://v1.tustreaming.cl/maderoantofagasta/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DmdBf9S.png" group-title="Canales de Chile",Aysen TV
+https://v1.tustreaming.cl/aysentv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" group-title="Canales de Chile",Canal 30 Loncomilla
+https://v1.tustreaming.cl/canal30loncomilla/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2KqGHvA.png" group-title="Canales de Chile",El Centro TV
+https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OJ3omla.jpeg" group-title="Canales de Chile",Emocion TV
+https://v1.tustreaming.cl/emociontv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uBC8e96.png" group-title="Canales de Chile",Genial TV
+https://v1.tustreaming.cl/genialtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I0nzI1y.png" group-title="Canales de Chile",La Melinkana TV
+https://v1.tustreaming.cl/melinkana/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4cg51eE.png" group-title="Canales de Chile",Marga Marga TV
+https://v1.tustreaming.cl/margamargatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png" group-title="Canales de Chile",Radio Frecuencia Uno
+https://v1.tustreaming.cl/frecuencia1tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/416_Sabor_TV.png" group-title="Canales de Chile",Sabor TV
+https://v1.tustreaming.cl/sabortv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PNKlJBj.png" group-title="Canales de Chile",TV5 Linares
+https://v1.tustreaming.cl/tv5linares/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1500_Radio_RT.png" group-title="CHILE",Radio RT | CL
+https://v1.tustreaming.cl/radiort/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Logotipo_Ays%C3%A9n_Televisi%C3%B3n.svg/320px-Logotipo_Ays%C3%A9n_Televisi%C3%B3n.svg.png" group-title="general",Aysen TV (2) [CL]
+https://v1.tustreaming.cl/aysentv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://margamargatv.cl/wp-content/uploads/2024/12/cropped-identidad_favicon-192x192.png" group-title="general",Marga Marga TV (2) [CL]
+https://v1.tustreaming.cl/margamargatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://s3-mspro.nyc3.cdn.digitaloceanspaces.com/tenant/5f47d1b0c6169d337c4d532e/mediaLibrary/photo/dfc35dae-1ef2-41dc-a0b5-79e0522be723-extra-large-standard-q100.webp" group-title="general",TV5 Linares (2) [CL]
+https://v1.tustreaming.cl/tv5linares/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/Radio_El_Conquistador_91.3_FM.jpg" group-title="music",Radio El Conquistador FM (2) [CL]
+https://v1.tustreaming.cl/conquistadorconcepcion/index.m3u8

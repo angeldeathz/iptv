@@ -284,6 +284,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-18"
   },
+  "http://186.33.1.71:8000/play/a00c": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://186.33.1.71:8000/play/a044": {
     "audio": "unknown",
     "languages": [
@@ -765,6 +775,16 @@
     "checked": "2026-11-09",
     "channel": "FX"
   },
+  "http://190.108.83.69:8000/play/a07h": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.108.83.69:8000/play/a0c9": {
     "audio": "unknown",
     "languages": [
@@ -1177,6 +1197,16 @@
     "checked": "2026-11-09",
     "channel": "ESPN"
   },
+  "http://190.60.40.165:1010/play/4bdw": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/4gph": {
     "audio": "spa",
     "languages": [
@@ -1198,6 +1228,17 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "ESPN 7"
+  },
+  "http://190.60.40.165:1010/play/7gjf": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-12-13"
   },
   "http://190.60.40.165:1010/play/8ryw": {
     "audio": "spa",
@@ -1318,6 +1359,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-30"
   },
+  "http://190.60.40.165:1010/play/a0mm": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/a0mo": {
     "audio": "spa",
     "languages": [
@@ -1385,6 +1436,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-30"
   },
+  "http://190.60.40.165:1010/play/a0o9": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/a0om": {
     "audio": "spa",
     "languages": [
@@ -1428,6 +1489,16 @@
     "checked": "2026-11-09",
     "channel": "HBO Family"
   },
+  "http://190.60.40.165:1010/play/a0p9": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/acuk": {
     "audio": "spa",
     "languages": [
@@ -1469,6 +1540,16 @@
     "fix": "use-mpegts",
     "checked": "2026-11-18"
   },
+  "http://190.60.40.165:1010/play/pabt": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/uemr": {
     "audio": "spa",
     "languages": [
@@ -1491,6 +1572,16 @@
     "checked": "2026-11-09",
     "channel": "ESPN 5"
   },
+  "http://190.60.40.165:1010/play/y81d": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.60.40.165:1010/play/yhhq": {
     "audio": "spa",
     "languages": [
@@ -1500,6 +1591,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-11-18"
+  },
+  "http://190.60.40.165:1010/play/yijj": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
   },
   "http://190.61.42.218:9000/play/a00h": {
     "audio": "spa",
@@ -1532,6 +1633,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-11-23"
+  },
+  "http://190.61.42.218:9000/play/a05i": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
   },
   "http://190.61.42.218:9000/play/a05p": {
     "audio": "spa",
@@ -1587,6 +1698,16 @@
     "checked": "2026-11-09",
     "channel": "Cinema Global"
   },
+  "http://190.61.42.218:9000/play/a090": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
+  },
   "http://190.61.42.218:9000/play/a09t": {
     "audio": "spa",
     "languages": [
@@ -1597,6 +1718,16 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "Las Estrellas"
+  },
+  "http://190.61.42.218:9000/play/a0cp": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
   },
   "http://190.61.43.117:45000/play/a05x": {
     "audio": "dual",
@@ -1685,6 +1816,16 @@
     "form": "hls",
     "fix": "keep-hls",
     "checked": "2026-12-06"
+  },
+  "http://38.224.48.4:8000/play/a0xd": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
   },
   "http://38.226.49.253:8000/play/a030": {
     "audio": "spa",
@@ -2190,6 +2331,16 @@
     "fix": "keep-hls",
     "checked": "2026-12-06"
   },
+  "http://45.186.254.75:8000/play/a047": {
+    "audio": "other",
+    "languages": [
+      "qad"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-12-13"
+  },
   "http://45.186.254.75:8000/play/a04v": {
     "audio": "spa",
     "languages": [
@@ -2243,6 +2394,38 @@
     "fix": "keep-hls",
     "checked": "2026-11-09",
     "channel": "TyC Sports"
+  },
+  "http://45.186.254.75:8000/play/a0bm": {
+    "audio": "dual",
+    "languages": [
+      "spa",
+      "eng"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-12-13"
+  },
+  "http://45.186.254.75:8000/play/a0bn": {
+    "audio": "dual",
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2026-12-13"
+  },
+  "http://45.186.254.75:8000/play/a0dd": {
+    "audio": "spa",
+    "languages": [
+      "spa"
+    ],
+    "delivery": "mpegts",
+    "form": "hls",
+    "fix": "keep-hls",
+    "checked": "2026-12-13"
   },
   "http://45.186.254.75:8000/play/a0en": {
     "audio": "unknown",

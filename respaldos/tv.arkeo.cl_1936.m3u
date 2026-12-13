@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1615_Bombi_TV.png",Bombi TV | CL
+https://tv.arkeo.cl:1936/bombitv/bombitv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/388_Interactiva_FM.png",Interactiva FM ✪ | CL
+https://tv.arkeo.cl:1936/interactivafm/interactivafm/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1670_Interactiva_TV_Senal_2.png",Interactiva TV Señal 2 ✪ | CL
+https://tv.arkeo.cl:1936/interactivatv/interactivatv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1005_Onda_Radio_TV.png",Onda Radio TV ✪ | CL
+https://tv.arkeo.cl:1936/ondaradiotv/ondaradiotv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1672_Preludio_TV_Senal_2.png",Preludio TV Señal 2 ✪ | CL
+https://tv.arkeo.cl:1936/preludio2/preludio2/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/407_Preludio_TV.png",Preludio TV | CL
+https://tv.arkeo.cl:1936/preludio/preludio/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1422_Radio_Rosa_FM.png",Radio Rosa FM | CL
+https://tv.arkeo.cl:1936/rosafm/rosafm/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1777_Radio_Via_7_TV.png",Radio Via 7 TV ✪ | CL
+https://tv.arkeo.cl:1936/radiovia7tv/radiovia7tv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/910_Raices_Arabes_TV.png",Raices Arabes TV | CL
+https://tv.arkeo.cl:1936/raicesarabestv/raicesarabestv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1004_Ritmo_TV.png",Ritmo TV | CL
+https://tv.arkeo.cl:1936/ritmofm/ritmofm/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/902_Nublevision.png",Ñublevision | CL
+https://tv.arkeo.cl:1936/nublevision/nublevision/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/A3Jiffe.png" group-title="Canales de Chile",Caldera Vision
+https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Canales de Chile",Club TV
+https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="Canales de Chile",Islita TV
+https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AWdgMCC.png" group-title="Canales de Chile",La Popular TV
+https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/widaSu3.png" group-title="Canales de Chile",Lila TV Pencahue
+https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gBpMAc3.png" group-title="Canales de Chile",Radio el Sembrador
+https://tv.arkeo.cl:1936/elsembrador/elsembrador/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZzUc6je.png" group-title="Canales de Chile",Radio Rancagua FM
+https://tv.arkeo.cl:1936/radiorancagua/radiorancagua/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BDKgDZG.png" group-title="Canales de Chile",RTV Nuble
+https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1726_EstacionTV.png" group-title="CHILE",EstaciónTV | CL [Opción 2]
+https://tv.arkeo.cl:1936/estaciontv/estaciontv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1482_Nacimiento_TV.png" group-title="CHILE",Nacimiento TV | CL
+https://tv.arkeo.cl:1936/evatelevision/evatelevision/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1676_TV_Bajo_Cero.png" group-title="CHILE",TV Bajo Cero ✪ | CL
+https://tv.arkeo.cl:1936/tvbajocero/tvbajocero/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mTesx1h.png" group-title="CHILE",Vision TV | CL [Opción 3]
+https://tv.arkeo.cl:1936/8044/8044/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/RTVNUBLE/picture?width=800&height=800" group-title="general",Ñuble RVT (2) [CL]
+https://tv.arkeo.cl:1936/canalrtv/canalrtv/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3875n4G.png" group-title="Música",Interradio TV
+https://tv.arkeo.cl:1936/8002/8002/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png" group-title="Música",Mundo de la Música TV
+https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8

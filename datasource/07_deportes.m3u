@@ -4,7 +4,7 @@
 http://45.186.254.75:8000/play/a041/index.m3u8
 
 #EXTINF:-1,TNT Sports
-http://157.100.9.51:8000/play/a1re/index.m3u8
+http://190.61.42.218:9000/play/a05i/index.m3u8
 
 #EXTINF:-1,TNT Sports Premium
 http://209.14.98.47:8000/play/a0x5/index.m3u8
@@ -13,7 +13,7 @@ http://209.14.98.47:8000/play/a0x5/index.m3u8
 http://190.211.172.154:8965/play/a040/index.m3u8
 
 #EXTINF:-1,ESPN Premium
-http://38.226.49.253:8000/play/a07t/index.m3u8
+http://190.60.40.165:1010/play/y81d/index.m3u8
 
 #EXTINF:-1,ESPN
 http://190.211.172.154:8965/play/a036/index.m3u8

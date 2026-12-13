@@ -604,3 +604,12 @@ http://209.14.98.47:8000/play/a0xe/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://docdog.top/logo/countries//argentina/espn-ar.png" group-title="Deportes" audio-track="spa,eng",ESPN
 http://186.33.1.71:8000/play/a0kg
+
+#EXTINF:-1 tvg-name="Malcolm 24/7" group-title="Infantiles",Malcolm 24/7
+http://23.153.217.158:8080/998411519tv/pa9qnqi/281253
+
+#EXTINF:-1 tvg-name="XITE Just Chill" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/xite-just-chill-be79594b42.png" group-title="Musica",XITE Just Chill
+https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8
+
+#EXTINF:-1,HBO 2
+http://186.33.1.71:8000/play/a00c/index.m3u8
