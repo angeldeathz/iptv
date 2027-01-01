@@ -54,9 +54,6 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=D3m0M3UCLWeb&Pl
 #EXTINF:-1,DOS KIDS
 http://190.211.172.154:8965/play/DOSKIDS/index.m3u8
 
-#EXTINF:-1,Baby Tv
-http://190.60.40.165:1010/play/kr4d
-
 #EXTINF:-1,Extrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 

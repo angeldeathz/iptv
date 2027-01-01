@@ -613,3 +613,8 @@ https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8
 
 #EXTINF:-1,HBO 2
 http://186.33.1.71:8000/play/a00c/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Family 2" tvg-logo="http://186.33.1.71:8000/playlist/tvg-logo/a0l5.png" audio-track="spa,eng",HBO Family 2
+http://190.61.42.218:9000/play/a02s
+#EXTINF:-1 tvg-name="HBO Family 3" tvg-logo="http://186.33.1.71:8000/playlist/tvg-logo/a0l5.png" audio-track="spa,eng",HBO Family 3
+http://186.33.1.71:8000/play/a0l5

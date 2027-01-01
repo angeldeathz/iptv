@@ -2417,6 +2417,16 @@
     "fix": "use-mpegts",
     "checked": "2026-12-13"
   },
+  "http://45.186.254.75:8000/play/a0cd": {
+    "audio": "other",
+    "languages": [
+      "und"
+    ],
+    "delivery": "mpegts",
+    "form": "mpegts",
+    "fix": "use-mpegts",
+    "checked": "2027-01-01"
+  },
   "http://45.186.254.75:8000/play/a0dd": {
     "audio": "spa",
     "languages": [

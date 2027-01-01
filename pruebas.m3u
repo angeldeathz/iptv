@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="SyFy 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Syfy.svg/1024px-Syfy.svg.png" audio-track="spa,eng",SyFy 1
+http://181.78.8.199:8000/play/a09x
+#EXTINF:-1 tvg-name="Paramount 1" tvg-logo="http://45.5.116.228:8000/playlist/tvg-logo/a0kl.png" audio-track="spa,eng",Paramount 1
+http://45.186.254.75:8000/play/a0cd
+#EXTINF:-1 tvg-name="Paramount 2" tvg-logo="http://45.5.116.228:8000/playlist/tvg-logo/a0kl.png" audio-track="spa,eng",Paramount 2
+http://181.224.200.5:2277/play/a0df
+#EXTINF:-1 tvg-name="Paramount 3" tvg-logo="http://45.5.116.228:8000/playlist/tvg-logo/a0kl.png" audio-track="spa,eng",Paramount 3
+http://45.5.116.228:8000/play/a0kl
